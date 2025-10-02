@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <PackageId>BlackScorpion.ObjectConversionExtensions</PackageId>
+    <Version>1.0.1</Version>
+    <Authors>Black Scorpion</Authors>
+    <Company>Black Scorpion</Company>
+    <Description>Powerful extension methods for object conversion with ToInt(), ToDouble(), ToLong() and more. Safe parsing with default values.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>blackscorpion;extension;conversion;object;utilities;parse;convert</PackageTags>
+    <PackageProjectUrl>https://github.com/BlackScorpion/ObjectConversionExtensions</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/BlackScorpion/ObjectConversionExtensions</RepositoryUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <OutputType>Library</OutputType>
+    <PackageIcon>icon.png</PackageIcon>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeXmlDocumentation>true</IncludeXmlDocumentation>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="icon.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
